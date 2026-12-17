@@ -1,0 +1,16 @@
+.gangsheet-settings .gangsheet-sizes input[type="text"],
+.gangsheet-settings .gangsheet-sizes input[type="number"] {
+  width: 100%;
+}
+.gangsheet-settings .gangsheet-logo-preview {
+  max-width: 160px;
+  max-height: 80px;
+  margin-top: 8px;
+  background: #f6f7f7;
+}
+.gangsheet-order-line {
+  margin: 8px 0 12px;
+}
+.gangsheet-order-line .button {
+  margin-right: 6px;
+}

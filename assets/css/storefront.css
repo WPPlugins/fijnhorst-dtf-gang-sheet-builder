@@ -1,0 +1,44 @@
+.gangsheet-open {
+  margin-top: 0.5rem;
+}
+.gangsheet-modal[hidden] {
+  display: none;
+}
+.gangsheet-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: rgba(17, 24, 39, 0.55);
+  display: flex;
+  padding: 12px;
+}
+.gangsheet-modal-card {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #eceff3;
+}
+.gangsheet-close {
+  align-self: flex-end;
+  margin: 8px;
+  min-height: 44px;
+  padding: 0 14px;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #dde2e8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.gangsheet-frame {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: #eceff3;
+}
+.gangsheet-cart-thumb {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  background: #f3efe6;
+}
